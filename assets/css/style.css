@@ -391,3 +391,18 @@ table.fig.tbl tr.total td { font-weight: 700; border-top: 2px solid #333; }
 
 .about:not(.about-pic) .about-text { justify-content: flex-start; padding-top: 22px; }
 @media (max-width: 1000px) { .about:not(.about-pic) .about-text { padding-top: 0; } }
+
+/* two central questions */
+.question + .question { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--rule); }
+.question .kicker { margin-bottom: 8px; }
+.question .about-text h3 { margin-bottom: 16px; }
+.question .btn-row { margin-top: 18px; }
+.question img { align-self: stretch; }
+
+/* second question: wide image on the right so it is not cropped */
+.question.flip { grid-template-columns: 1fr 520px; align-items: center; }
+.question.flip img { order: 2; height: auto; min-height: 0; aspect-ratio: 1400 / 695; object-fit: contain; background: #fff; align-self: center; }
+@media (max-width: 1000px) {
+  .question.flip { grid-template-columns: 1fr; }
+  .question.flip img { order: 0; }
+}
