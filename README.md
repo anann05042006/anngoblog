@@ -1,12 +1,12 @@
-# Ha An Ngo — Unilever in Vietnam (INB20012)
+# Ha An Ngo — Asian Regionalism & Global Business
 
-Website cá nhân (HTML/CSS thuần, không cần build) cho báo cáo INB20012 "Unilever in Vietnam", Swinburne University of Technology.
+Website cá nhân (HTML/CSS thuần, không cần build) cho bài blog INB20012, Swinburne University of Technology.
 
 ## Cấu trúc
 
 ```
 index.html                  Trang chủ + giới thiệu tác giả
-unilever-in-vietnam.html    Báo cáo đầy đủ (mục 1–10, phụ lục, tài liệu tham khảo)
+hedging-not-hugging.html    Bài viết đầy đủ
 assets/css/style.css        Giao diện
 assets/js/main.js           Menu mobile, thanh tiến độ đọc, mục lục tự sáng, hiệu ứng hiện dần
 assets/img/                 Logo và hình ảnh
@@ -32,7 +32,7 @@ Nếu đặt tên repository là `<tên-tài-khoản>.github.io` thì địa ch�
 
 ## Chỉnh sửa nhanh
 
-- **Ngày nộp**: tìm `4 December 2026` trong `unilever-in-vietnam.html`.
-- **Danh sách tài liệu tham khảo (mục 12)**: mục *Reference list* ở cuối `unilever-in-vietnam.html`, thay bằng danh sách đầy đủ nếu cần.
+- **Ngày nộp**: tìm `13 / 10 / 2026` trong `hedging-not-hugging.html`.
+- **Danh sách tài liệu tham khảo**: mục *Reference list* ở cuối `hedging-not-hugging.html`, thay bằng danh sách đầy đủ nếu cần.
 - **Mã số sinh viên**: nằm trong thẻ thông tin ở `index.html`; xoá dòng đó nếu không muốn công khai.
 - **Màu chủ đạo**: biến `--accent` và `--navy` ở đầu `assets/css/style.css`.

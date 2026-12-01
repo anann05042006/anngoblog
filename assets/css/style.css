@@ -6,21 +6,21 @@
    ========================================================= */
 
 :root {
-  --navy: #0B2A66;
-  --navy-dark: #081c47;
-  --accent: #C3262B;
-  --accent-dark: #9c1d21;
+  --navy: #1B2A5B;
+  --navy-dark: #121c3f;
+  --accent: #A8553A;
+  --accent-dark: #8a432b;
   --ink: #2B2B2B;
   --ink-soft: #444444;
   --muted: #6B6B6B;
   --line: #d9d6d0;
   --rule: #C9C9C9;
   --paper: #ffffff;
-  --tint: #EEF2F9;
-  --th-blue: #0B2A66;
-  --th-teal: #0B2A66;
-  --th-red: #0B2A66;
-  --cell-alt: #F3F6FB;
+  --tint: #F6F3EE;
+  --th-blue: #3C5F86;
+  --th-teal: #5C8A82;
+  --th-red: #B96B64;
+  --cell-alt: #EFEDE8;
   --serif: "Times New Roman", Times, "Liberation Serif", serif;
   --label: Georgia, "Times New Roman", serif;
   --maxw: 1180px;
@@ -237,7 +237,7 @@ table.fig td { padding: 12px 14px; border: 1px solid #333; vertical-align: middl
 table.fig td:nth-child(1), table.fig td:nth-child(3) { background: var(--cell-alt); }
 table.fig td:nth-child(2) { background: #fff; text-align: center; }
 table.fig tbody tr { transition: background .15s; }
-table.fig tbody tr:hover td:nth-child(2) { background: #f3f6fb; }
+table.fig tbody tr:hover td:nth-child(2) { background: #fbf9f5; }
 
 /* references */
 .refs { border-top: 2px solid var(--navy); margin-top: 2.4em; padding-top: 6px; scroll-margin-top: 100px; }
@@ -266,7 +266,7 @@ table.fig tbody tr:hover td:nth-child(2) { background: #f3f6fb; }
 .site-footer h5 { margin: 0 0 12px; color: #fff; font-family: var(--label); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
 .site-footer p { margin: 0 0 6px; line-height: 1.55; }
 .site-footer a { color: #fff; }
-.site-footer a:hover { color: #ffb3b5; }
+.site-footer a:hover { color: #f0c2b2; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
 .site-footer li { margin: 6px 0; }
 .legal { border-top: 1px solid #2c3866; padding: 16px 0; font-size: 13px; color: #9aa1bd; }
@@ -324,6 +324,9 @@ table.fig tbody tr:hover td:nth-child(2) { background: #f3f6fb; }
 @media (max-width: 1000px) { .about-pic { grid-template-columns: 1fr; } }
 
 
+/* ---------- Unilever report: own navy/red palette, scoped so the older article is untouched ---------- */
+body.unilever { --navy:#0B2A66; --navy-dark:#081c47; --accent:#C3262B; --accent-dark:#9c1d21; --tint:#EEF2F9; --cell-alt:#F3F6FB; }
+.featured + .featured { margin-top: 28px; }
 /* ---------- report additions ---------- */
 table.fig.tbl { min-width: 640px; font-size: 14.5px; }
 table.fig.tbl th { background: var(--navy); font-size: 14.5px; padding: 11px 10px; }
